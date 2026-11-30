@@ -780,15 +780,38 @@
   },
   {
     "name": "app-window",
-    "tags": ["application", "menu bar", "pane", "executable"]
+    "tags": [
+      "application",
+      "app",
+      "window",
+      "gui",
+      "interface",
+      "modal",
+      "popup",
+      "menu bar",
+      "pane",
+      "executable",
+      "instance",
+      "integration",
+      "software"
+    ]
   },
   {
     "name": "app-window-mac",
     "tags": [
       "application",
+      "app",
+      "window",
+      "gui",
+      "interface",
+      "modal",
+      "popup",
       "menu bar",
       "pane",
       "executable",
+      "instance",
+      "integration",
+      "software",
       "preferences",
       "macos",
       "osx",
@@ -799,6 +822,154 @@
       "minimize",
       "maximize",
       "native app"
+    ]
+  },
+  {
+    "name": "app-window-mac-minus",
+    "tags": [
+      "application",
+      "app",
+      "window",
+      "gui",
+      "interface",
+      "modal",
+      "popup",
+      "menu bar",
+      "pane",
+      "executable",
+      "instance",
+      "integration",
+      "software",
+      "preferences",
+      "macos",
+      "osx",
+      "desktop",
+      "title bar",
+      "traffic lights",
+      "close button",
+      "minimize",
+      "maximize",
+      "native app",
+      "minus",
+      "remove",
+      "delete",
+      "cancel",
+      "erase",
+      "subtract",
+      "reduce",
+      "clear",
+      "exclude",
+      "-",
+      "close",
+      "uninstall",
+      "collapse"
+    ]
+  },
+  {
+    "name": "app-window-mac-plus",
+    "tags": [
+      "application",
+      "app",
+      "window",
+      "gui",
+      "interface",
+      "modal",
+      "popup",
+      "menu bar",
+      "pane",
+      "executable",
+      "instance",
+      "integration",
+      "software",
+      "preferences",
+      "macos",
+      "osx",
+      "desktop",
+      "title bar",
+      "traffic lights",
+      "close button",
+      "minimize",
+      "maximize",
+      "native app",
+      "plus",
+      "add",
+      "new",
+      "create",
+      "+",
+      "increase",
+      "increment",
+      "extra",
+      "insert",
+      "addition",
+      "added",
+      "open",
+      "install",
+      "tab",
+      "expand"
+    ]
+  },
+  {
+    "name": "app-window-minus",
+    "tags": [
+      "application",
+      "app",
+      "window",
+      "gui",
+      "interface",
+      "modal",
+      "popup",
+      "menu bar",
+      "pane",
+      "executable",
+      "instance",
+      "integration",
+      "software",
+      "minus",
+      "remove",
+      "delete",
+      "cancel",
+      "erase",
+      "subtract",
+      "reduce",
+      "clear",
+      "exclude",
+      "-",
+      "close",
+      "uninstall",
+      "collapse"
+    ]
+  },
+  {
+    "name": "app-window-plus",
+    "tags": [
+      "application",
+      "app",
+      "window",
+      "gui",
+      "interface",
+      "modal",
+      "popup",
+      "menu bar",
+      "pane",
+      "executable",
+      "instance",
+      "integration",
+      "software",
+      "plus",
+      "add",
+      "new",
+      "create",
+      "+",
+      "increase",
+      "increment",
+      "extra",
+      "insert",
+      "addition",
+      "added",
+      "open",
+      "install",
+      "tab",
+      "expand"
     ]
   },
   {
@@ -3004,6 +3175,27 @@
     "tags": ["baggage", "luggage", "travel", "cart", "trolley", "suitcase"]
   },
   {
+    "name": "balcony",
+    "tags": [
+      "accommodation",
+      "architecture",
+      "balustrade",
+      "booking",
+      "building",
+      "building management",
+      "home",
+      "home design",
+      "hotel",
+      "outdoor",
+      "patio",
+      "property",
+      "railing",
+      "real estate",
+      "terrace",
+      "veranda"
+    ]
+  },
+  {
     "name": "ball-wave",
     "tags": [
       "polo",
@@ -3318,6 +3510,19 @@
     ]
   },
   {
+    "name": "baseball",
+    "tags": [
+      "home run",
+      "pitcher",
+      "bat",
+      "innings",
+      "rounders",
+      "softball",
+      "diamond",
+      "catcher"
+    ]
+  },
+  {
     "name": "baseline",
     "tags": [
       "alphabet",
@@ -3327,6 +3532,21 @@
       "typography",
       "format",
       "color"
+    ]
+  },
+  {
+    "name": "basketball",
+    "tags": [
+      "bounce",
+      "hoop",
+      "netball",
+      "court",
+      "dribble",
+      "slam dunk",
+      "alley-oop",
+      "team",
+      "score",
+      "nba"
     ]
   },
   { "name": "bath", "tags": ["amenities", "services", "bathroom", "shower"] },
@@ -3400,6 +3620,21 @@
       "health",
       "maximum",
       "upgrade"
+    ]
+  },
+  {
+    "name": "beach-ball",
+    "tags": [
+      "inflatable",
+      "summer",
+      "holiday",
+      "vacation",
+      "seaside",
+      "toys",
+      "kids",
+      "children",
+      "play",
+      "pool"
     ]
   },
   {
@@ -5100,6 +5335,12 @@
       "revealed",
       "blank",
       "plain",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "lines",
+      "paragraph",
       "docs",
       "wiki",
       "knowledge base"
@@ -5253,6 +5494,12 @@
       "homework",
       "research",
       "documentation",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "lines",
+      "paragraph",
       "docs",
       "wiki",
       "knowledge base"
@@ -5987,6 +6234,56 @@
     "tags": ["archer", "archery", "game", "war", "weapon"]
   },
   {
+    "name": "bowl-chopsticks",
+    "tags": [
+      "food",
+      "dish",
+      "restaurant",
+      "course",
+      "meal",
+      "bowl",
+      "starter",
+      "ramen",
+      "noodles",
+      "soup",
+      "cuisine",
+      "japanese",
+      "asian food",
+      "broth",
+      "udon",
+      "soba",
+      "pho",
+      "miso",
+      "noodle soup",
+      "noodle bowl",
+      "dining",
+      "poke",
+      "culinary",
+      "asian",
+      "chinese",
+      "oriental",
+      "eastern",
+      "brunch",
+      "lunch",
+      "dinner"
+    ]
+  },
+  {
+    "name": "bowling",
+    "tags": [
+      "ten-pin",
+      "10 pin",
+      "pins",
+      "ball",
+      "lane",
+      "alley",
+      "strike",
+      "spare",
+      "score",
+      "indoor"
+    ]
+  },
+  {
     "name": "box",
     "tags": [
       "cube",
@@ -6076,6 +6373,29 @@
     ]
   },
   {
+    "name": "boxing-glove",
+    "tags": [
+      "sports",
+      "mma",
+      "fight",
+      "combat",
+      "martial arts",
+      "training",
+      "equipment",
+      "athlete",
+      "competition",
+      "ultimate",
+      "fighting",
+      "championship",
+      "punch",
+      "hand",
+      "fist",
+      "jab",
+      "protection",
+      "padding"
+    ]
+  },
+  {
     "name": "braces",
     "tags": [
       "json",
@@ -6086,6 +6406,27 @@
       "data",
       "{",
       "}"
+    ]
+  },
+  {
+    "name": "braces-sigma",
+    "tags": [
+      "alphabet",
+      "character",
+      "text",
+      "font",
+      "typography",
+      "latex",
+      "math",
+      "formula",
+      "sum",
+      "expression",
+      "structure",
+      "curly braces",
+      "parse tree",
+      "syntax tree",
+      "summation notation",
+      "equation editor"
     ]
   },
   {
@@ -7745,6 +8086,13 @@
   {
     "name": "captions",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "closed captions",
       "subtitles",
       "subhead",
@@ -7757,6 +8105,13 @@
   {
     "name": "captions-off",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "closed captions",
       "subtitles",
       "subhead",
@@ -9152,6 +9507,40 @@
     ]
   },
   {
+    "name": "chevrons-down-up-offset",
+    "tags": [
+      "direction",
+      "movement",
+      "vertical",
+      "downward",
+      "downwards",
+      "south",
+      "descend",
+      "page down",
+      "upward",
+      "upwards",
+      "north",
+      "ascend",
+      "page up",
+      "bidirectional",
+      "two-way",
+      "2-way",
+      "swap",
+      "switch",
+      "offset",
+      "stream",
+      "streaming",
+      "remote",
+      "io",
+      "input",
+      "output",
+      "transfer",
+      "balance",
+      "ups and downs",
+      "fluctuations"
+    ]
+  },
+  {
     "name": "chevrons-from-axis-dashed-horizontal",
     "tags": ["dashed", "dotted", "broken line", "expand", "unfold"]
   },
@@ -9277,6 +9666,33 @@
       "west",
       "collapse",
       "fold"
+    ]
+  },
+  {
+    "name": "chevrons-right-left-offset",
+    "tags": [
+      "direction",
+      "movement",
+      "horizontal",
+      "rightward",
+      "rightwards",
+      "east",
+      "leftward",
+      "leftwards",
+      "west",
+      "bidirectional",
+      "two-way",
+      "2-way",
+      "swap",
+      "switch",
+      "offset",
+      "remote",
+      "connection",
+      "session",
+      "ssh",
+      "terminal",
+      "code editor",
+      "programming"
     ]
   },
   {
@@ -11398,7 +11814,22 @@
     ]
   },
   { "name": "clipboard-copy", "tags": ["copy", "paste"] },
-  { "name": "clipboard-list", "tags": ["copy", "paste", "tasks", "checklist"] },
+  {
+    "name": "clipboard-list",
+    "tags": [
+      "copy",
+      "paste",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "tasks",
+      "checklist"
+    ]
+  },
   {
     "name": "clipboard-minus",
     "tags": [
@@ -12414,6 +12845,114 @@
     ]
   },
   {
+    "name": "columns-2-plus-left",
+    "tags": [
+      "lines",
+      "list",
+      "queue",
+      "preview",
+      "panel",
+      "parallel",
+      "series",
+      "split",
+      "vertical",
+      "horizontal",
+      "half",
+      "center",
+      "middle",
+      "even",
+      "sidebar",
+      "drawer",
+      "gutter",
+      "fold",
+      "reflow",
+      "typography",
+      "pagination",
+      "pages",
+      "plus",
+      "add",
+      "new",
+      "create",
+      "+",
+      "increase",
+      "increment",
+      "extra",
+      "insert",
+      "addition",
+      "added",
+      "position",
+      "placement",
+      "left",
+      "left edge",
+      "leftmost",
+      "left side",
+      "inline",
+      "x",
+      "x-axis",
+      "settings",
+      "customize",
+      "table",
+      "grid",
+      "adjust",
+      "configuration",
+      "layout"
+    ]
+  },
+  {
+    "name": "columns-2-plus-right",
+    "tags": [
+      "lines",
+      "list",
+      "queue",
+      "preview",
+      "panel",
+      "parallel",
+      "series",
+      "split",
+      "vertical",
+      "horizontal",
+      "half",
+      "center",
+      "middle",
+      "even",
+      "sidebar",
+      "drawer",
+      "gutter",
+      "fold",
+      "reflow",
+      "typography",
+      "pagination",
+      "pages",
+      "plus",
+      "add",
+      "new",
+      "create",
+      "+",
+      "increase",
+      "increment",
+      "extra",
+      "insert",
+      "addition",
+      "added",
+      "position",
+      "placement",
+      "right",
+      "right edge",
+      "rightmost",
+      "right side",
+      "inline",
+      "x",
+      "x-axis",
+      "settings",
+      "customize",
+      "table",
+      "grid",
+      "adjust",
+      "configuration",
+      "layout"
+    ]
+  },
+  {
     "name": "columns-3",
     "tags": [
       "lines",
@@ -13001,7 +13540,42 @@
   },
   {
     "name": "credit-card",
-    "tags": ["bank", "purchase", "payment", "cc", "cashier", "merchant"]
+    "tags": [
+      "bank",
+      "purchase",
+      "payment",
+      "cc",
+      "cashier",
+      "merchant",
+      "banking",
+      "wallet",
+      "checkout",
+      "billing",
+      "account",
+      "cardholder",
+      "debit",
+      "atm",
+      "cash machine",
+      "cash point",
+      "withdrawal",
+      "finance",
+      "financial",
+      "transaction",
+      "spending",
+      "budget",
+      "shopping",
+      "retail",
+      "store",
+      "mall",
+      "consumer",
+      "loyalty",
+      "points",
+      "cashback",
+      "contactless",
+      "chip",
+      "swipe",
+      "tap"
+    ]
   },
   {
     "name": "credit-card-check",
@@ -13012,6 +13586,34 @@
       "cc",
       "cashier",
       "merchant",
+      "banking",
+      "wallet",
+      "checkout",
+      "billing",
+      "account",
+      "cardholder",
+      "debit",
+      "atm",
+      "cash machine",
+      "cash point",
+      "withdrawal",
+      "finance",
+      "financial",
+      "transaction",
+      "spending",
+      "budget",
+      "shopping",
+      "retail",
+      "store",
+      "mall",
+      "consumer",
+      "loyalty",
+      "points",
+      "cashback",
+      "contactless",
+      "chip",
+      "swipe",
+      "tap",
       "checkmark",
       "done",
       "completed",
@@ -13031,15 +13633,6 @@
       "okay",
       "ok",
       "enabled",
-      "debit",
-      "banking",
-      "finance",
-      "transaction",
-      "wallet",
-      "checkout",
-      "billing",
-      "account",
-      "cardholder",
       "authorized"
     ]
   },
@@ -13052,6 +13645,34 @@
       "cc",
       "cashier",
       "merchant",
+      "banking",
+      "wallet",
+      "checkout",
+      "billing",
+      "account",
+      "cardholder",
+      "debit",
+      "atm",
+      "cash machine",
+      "cash point",
+      "withdrawal",
+      "finance",
+      "financial",
+      "transaction",
+      "spending",
+      "budget",
+      "shopping",
+      "retail",
+      "store",
+      "mall",
+      "consumer",
+      "loyalty",
+      "points",
+      "cashback",
+      "contactless",
+      "chip",
+      "swipe",
+      "tap",
       "minus",
       "remove",
       "delete",
@@ -13062,18 +13683,10 @@
       "clear",
       "exclude",
       "-",
-      "debit",
       "unlink",
       "revoke",
       "decline",
-      "canceled",
-      "banking",
-      "finance",
-      "wallet",
-      "transaction",
-      "billing",
-      "account",
-      "checkout"
+      "canceled"
     ]
   },
   {
@@ -13085,6 +13698,34 @@
       "cc",
       "cashier",
       "merchant",
+      "banking",
+      "wallet",
+      "checkout",
+      "billing",
+      "account",
+      "cardholder",
+      "debit",
+      "atm",
+      "cash machine",
+      "cash point",
+      "withdrawal",
+      "finance",
+      "financial",
+      "transaction",
+      "spending",
+      "budget",
+      "shopping",
+      "retail",
+      "store",
+      "mall",
+      "consumer",
+      "loyalty",
+      "points",
+      "cashback",
+      "contactless",
+      "chip",
+      "swipe",
+      "tap",
       "plus",
       "add",
       "new",
@@ -13096,15 +13737,6 @@
       "insert",
       "addition",
       "added",
-      "debit",
-      "banking",
-      "finance",
-      "transaction",
-      "wallet",
-      "checkout",
-      "billing",
-      "account",
-      "cardholder",
       "link",
       "save",
       "method",
@@ -13120,20 +13752,38 @@
       "cc",
       "cashier",
       "merchant",
-      "atm",
-      "terminal",
+      "banking",
+      "wallet",
       "checkout",
-      "kiosk",
-      "pos",
-      "point of sale",
+      "billing",
+      "account",
+      "cardholder",
+      "debit",
+      "atm",
+      "cash machine",
+      "cash point",
+      "withdrawal",
+      "finance",
+      "financial",
       "transaction",
+      "spending",
+      "budget",
+      "shopping",
+      "retail",
+      "store",
+      "mall",
+      "consumer",
+      "loyalty",
+      "points",
+      "cashback",
       "contactless",
       "chip",
       "swipe",
       "tap",
-      "banking",
-      "finance",
-      "retail"
+      "terminal",
+      "kiosk",
+      "pos",
+      "point of sale"
     ]
   },
   {
@@ -13145,6 +13795,34 @@
       "cc",
       "cashier",
       "merchant",
+      "banking",
+      "wallet",
+      "checkout",
+      "billing",
+      "account",
+      "cardholder",
+      "debit",
+      "atm",
+      "cash machine",
+      "cash point",
+      "withdrawal",
+      "finance",
+      "financial",
+      "transaction",
+      "spending",
+      "budget",
+      "shopping",
+      "retail",
+      "store",
+      "mall",
+      "consumer",
+      "loyalty",
+      "points",
+      "cashback",
+      "contactless",
+      "chip",
+      "swipe",
+      "tap",
       "x",
       "remove",
       "delete",
@@ -13170,15 +13848,6 @@
       "failed",
       "unavailable",
       "error",
-      "debit",
-      "banking",
-      "finance",
-      "transaction",
-      "wallet",
-      "checkout",
-      "billing",
-      "account",
-      "cardholder",
       "declined",
       "rejected",
       "invalid"
@@ -14860,6 +15529,31 @@
     ]
   },
   {
+    "name": "elevator",
+    "tags": [
+      "direction",
+      "movement",
+      "vertical",
+      "upward",
+      "upwards",
+      "north",
+      "ascend",
+      "page up",
+      "downward",
+      "downwards",
+      "south",
+      "descend",
+      "page down",
+      "building",
+      "doors",
+      "floor",
+      "lift",
+      "lobby",
+      "shaft",
+      "transportation"
+    ]
+  },
+  {
     "name": "ellipse",
     "tags": [
       "shape",
@@ -16318,7 +17012,63 @@
   },
   {
     "name": "file-text",
-    "tags": ["document", "data", "txt", "pdf", "doc", "docx", "word", "docs"]
+    "tags": [
+      "document",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "data",
+      "txt",
+      "pdf",
+      "doc",
+      "docx",
+      "word",
+      "docs"
+    ]
+  },
+  {
+    "name": "file-text-sparkles",
+    "tags": [
+      "document",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "data",
+      "txt",
+      "pdf",
+      "doc",
+      "docx",
+      "word",
+      "docs",
+      "sparkle",
+      "magic",
+      "ai",
+      "stars",
+      "glitter",
+      "shimmer",
+      "twinkle",
+      "shine",
+      "shiny",
+      "enchantment",
+      "polish",
+      "sanitize",
+      "artificial intelligence",
+      "smart",
+      "assistant",
+      "automation",
+      "generate",
+      "enhancement",
+      "summarize",
+      "enhance"
+    ]
   },
   {
     "name": "file-type",
@@ -17383,6 +18133,25 @@
   },
   { "name": "folders", "tags": ["multiple", "copy", "directories"] },
   {
+    "name": "football",
+    "tags": ["soccer", "futbol", "kick", "pitch", "goal", "score", "bounce"]
+  },
+  {
+    "name": "football-helmet",
+    "tags": [
+      "american",
+      "gridiron",
+      "team",
+      "protective equipment",
+      "protection",
+      "padding",
+      "headgear",
+      "safety",
+      "concussion",
+      "nfl"
+    ]
+  },
+  {
     "name": "footprints",
     "tags": ["steps", "walking", "foot", "feet", "trail", "shoe"]
   },
@@ -17835,7 +18604,12 @@
       "empty",
       "dead",
       "obsolete",
-      "outdated"
+      "outdated",
+      "arcade",
+      "classic",
+      "retro",
+      "costume",
+      "sheet"
     ]
   },
   { "name": "gift", "tags": ["present", "box", "birthday", "party"] },
@@ -18117,6 +18891,52 @@
     ]
   },
   {
+    "name": "globe-clock",
+    "tags": [
+      "world",
+      "browser",
+      "language",
+      "translate",
+      "location",
+      "country",
+      "coverage",
+      "publish",
+      "connection",
+      "global",
+      "earth",
+      "globe",
+      "internet",
+      "planet",
+      "network",
+      "www",
+      "http",
+      "https",
+      "website",
+      "clock",
+      "time",
+      "hour",
+      "minute",
+      "second",
+      "timestamp",
+      "timer",
+      "duration",
+      "interval",
+      "frequency",
+      "schedule",
+      "deadline",
+      "pending",
+      "delayed",
+      "watch",
+      "history",
+      "world clock",
+      "timezone",
+      "international time",
+      "time conversion",
+      "time difference",
+      "local time"
+    ]
+  },
+  {
     "name": "globe-code",
     "tags": [
       "world",
@@ -18337,6 +19157,25 @@
   {
     "name": "goal",
     "tags": ["flag", "bullseye", "result", "outcome", "objective", "okr"]
+  },
+  {
+    "name": "golf-ball",
+    "tags": [
+      "score",
+      "club",
+      "course",
+      "tee",
+      "fairway",
+      "green",
+      "putting",
+      "putt",
+      "golfer",
+      "hole",
+      "tournament",
+      "recreation",
+      "leisure",
+      "outdoor"
+    ]
   },
   {
     "name": "gpu",
@@ -19949,6 +20788,19 @@
   },
   { "name": "ice-cream-cone", "tags": ["gelato", "food"] },
   {
+    "name": "ice-skate",
+    "tags": [
+      "skates",
+      "ice rink",
+      "figure skating",
+      "speed skating",
+      "boots",
+      "shoes",
+      "footwear",
+      "winter"
+    ]
+  },
+  {
     "name": "id-card",
     "tags": ["card", "badge", "identity", "authentication", "secure"]
   },
@@ -20075,6 +20927,32 @@
       "insert",
       "addition",
       "added"
+    ]
+  },
+  {
+    "name": "image-sparkles",
+    "tags": [
+      "picture",
+      "photo",
+      "sparkle",
+      "magic",
+      "ai",
+      "stars",
+      "glitter",
+      "shimmer",
+      "twinkle",
+      "shine",
+      "shiny",
+      "enchantment",
+      "polish",
+      "sanitize",
+      "artificial intelligence",
+      "smart",
+      "assistant",
+      "automation",
+      "generate",
+      "enhancement",
+      "enhance"
     ]
   },
   {
@@ -21031,7 +21909,21 @@
   },
   {
     "name": "layout-list",
-    "tags": ["todo", "tasks", "items", "pending", "image", "photo"]
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "todo",
+      "tasks",
+      "items",
+      "pending",
+      "image",
+      "photo"
+    ]
   },
   {
     "name": "layout-panel-left",
@@ -21999,10 +22891,29 @@
       "unchain"
     ]
   },
-  { "name": "list", "tags": ["options"] },
+  {
+    "name": "list",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "options"
+    ]
+  },
   {
     "name": "list-check",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "checkmark",
       "done",
       "completed",
@@ -22030,6 +22941,13 @@
   {
     "name": "list-checks",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "checkmark",
       "done",
       "completed",
@@ -22057,6 +22975,13 @@
   {
     "name": "list-chevrons-down-up",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "options",
       "direction",
       "movement",
@@ -22089,6 +23014,13 @@
   {
     "name": "list-chevrons-up-down",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "options",
       "direction",
       "movement",
@@ -22121,6 +23053,13 @@
   {
     "name": "list-clock",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "clock",
       "time",
       "hour",
@@ -22149,6 +23088,13 @@
   {
     "name": "list-collapse",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "items",
       "collapse",
       "fold",
@@ -22164,11 +23110,45 @@
       "less"
     ]
   },
-  { "name": "list-end", "tags": ["queue", "bottom", "end", "playlist"] },
-  { "name": "list-filter", "tags": ["options"] },
+  {
+    "name": "list-end",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "queue",
+      "bottom",
+      "end",
+      "playlist"
+    ]
+  },
+  {
+    "name": "list-filter",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "options"
+    ]
+  },
   {
     "name": "list-filter-plus",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "options",
       "plus",
       "add",
@@ -22184,11 +23164,42 @@
       "filter"
     ]
   },
-  { "name": "list-indent-decrease", "tags": ["text", "tab"] },
-  { "name": "list-indent-increase", "tags": ["text", "tab"] },
+  {
+    "name": "list-indent-decrease",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "tab"
+    ]
+  },
+  {
+    "name": "list-indent-increase",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "tab"
+    ]
+  },
   {
     "name": "list-minus",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "minus",
       "remove",
       "delete",
@@ -22206,11 +23217,31 @@
   },
   {
     "name": "list-music",
-    "tags": ["playlist", "queue", "music", "audio", "playback"]
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "playlist",
+      "queue",
+      "music",
+      "audio",
+      "playback"
+    ]
   },
   {
     "name": "list-ordered",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "digit",
       "number",
       "numeral",
@@ -22223,6 +23254,13 @@
   {
     "name": "list-plus",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "plus",
       "add",
       "new",
@@ -22241,11 +23279,31 @@
   },
   {
     "name": "list-restart",
-    "tags": ["reset", "refresh", "reload", "playlist", "replay"]
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "reset",
+      "refresh",
+      "reload",
+      "playlist",
+      "replay"
+    ]
   },
   {
     "name": "list-sort-ascending",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "sort",
       "order",
       "arrange",
@@ -22270,6 +23328,13 @@
   {
     "name": "list-sort-descending",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "sort",
       "order",
       "arrange",
@@ -22293,11 +23358,31 @@
   },
   {
     "name": "list-start",
-    "tags": ["queue", "top", "start", "next", "playlist"]
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "queue",
+      "top",
+      "start",
+      "next",
+      "playlist"
+    ]
   },
   {
     "name": "list-todo",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "todo",
       "done",
       "check",
@@ -22309,11 +23394,45 @@
       "checklist"
     ]
   },
-  { "name": "list-tree", "tags": ["tree", "browser"] },
-  { "name": "list-video", "tags": ["playlist", "video", "playback"] },
+  {
+    "name": "list-tree",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "tree",
+      "browser"
+    ]
+  },
+  {
+    "name": "list-video",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "playlist",
+      "video",
+      "playback"
+    ]
+  },
   {
     "name": "list-x",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "x",
       "remove",
       "delete",
@@ -22342,6 +23461,56 @@
       "playlist",
       "subtract",
       "unqueue"
+    ]
+  },
+  {
+    "name": "list-x-corner",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "x",
+      "remove",
+      "delete",
+      "cancel",
+      "clear",
+      "close",
+      "discard",
+      "dismiss",
+      "erase",
+      "abort",
+      "reject",
+      "canceled",
+      "cancelled",
+      "cancellation",
+      "cross",
+      "times",
+      "ex",
+      "×",
+      "deny",
+      "decline",
+      "refuse",
+      "disabled",
+      "failed",
+      "unavailable",
+      "error",
+      "playlist",
+      "subtract",
+      "unqueue",
+      "mark",
+      "sharp",
+      "options",
+      "bottom",
+      "to-do",
+      "checklist",
+      "item",
+      "task",
+      "entry",
+      "queue"
     ]
   },
   {
@@ -22511,7 +23680,22 @@
   { "name": "log-out", "tags": ["sign out", "arrow", "exit", "auth", "quit"] },
   {
     "name": "logs",
-    "tags": ["options", "list", "menu", "order", "queue", "tasks", "logs"]
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "options",
+      "list",
+      "menu",
+      "order",
+      "queue",
+      "tasks",
+      "logs"
+    ]
   },
   {
     "name": "lollipop",
@@ -22800,6 +23984,25 @@
       "inspection",
       "visual search",
       "loupe"
+    ]
+  },
+  {
+    "name": "mail-send",
+    "tags": [
+      "email",
+      "message",
+      "letter",
+      "unread",
+      "send",
+      "resend",
+      "retry",
+      "invite",
+      "invitation",
+      "outgoing",
+      "outbox",
+      "submit",
+      "delivery",
+      "dispatch"
     ]
   },
   {
@@ -23881,6 +25084,13 @@
       "dialog",
       "feedback",
       "speech bubble",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "speech",
       "bubble",
       "sms",
@@ -23891,8 +25101,6 @@
       "thread",
       "transcript",
       "written",
-      "writing",
-      "lines",
       "support",
       "chatbot"
     ]
@@ -24292,7 +25500,14 @@
       "conversation",
       "dialog",
       "feedback",
-      "speech bubble"
+      "speech bubble",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph"
     ]
   },
   {
@@ -25733,7 +26948,21 @@
   },
   {
     "name": "newspaper",
-    "tags": ["news", "feed", "home", "magazine", "article", "headline"]
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "news",
+      "feed",
+      "home",
+      "magazine",
+      "article",
+      "headline"
+    ]
   },
   {
     "name": "nfc",
@@ -25985,10 +27214,15 @@
       "study",
       "homework",
       "research",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "lines",
+      "paragraph",
       "pages",
       "paper",
       "write",
-      "lines",
       "opened",
       "docs",
       "wiki",
@@ -25998,6 +27232,13 @@
   {
     "name": "notepad-text",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "notebook",
       "notes",
       "pages",
@@ -26009,7 +27250,6 @@
       "planner",
       "diary",
       "journal",
-      "writing",
       "write",
       "written",
       "reading",
@@ -26021,13 +27261,19 @@
       "study",
       "homework",
       "research",
-      "lines",
       "opened"
     ]
   },
   {
     "name": "notepad-text-dashed",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "notebook",
       "notes",
       "pages",
@@ -26039,7 +27285,6 @@
       "planner",
       "diary",
       "journal",
-      "writing",
       "write",
       "written",
       "reading",
@@ -26051,7 +27296,6 @@
       "study",
       "homework",
       "research",
-      "lines",
       "opened",
       "dashed",
       "dotted",
@@ -28179,6 +29423,7 @@
     "name": "plane-landing",
     "tags": ["plane", "trip", "airplane", "arrival", "landing"]
   },
+  { "name": "plane-off", "tags": ["plane", "trip", "airplane"] },
   {
     "name": "plane-takeoff",
     "tags": ["plane", "trip", "airplane", "departure", "takeoff"]
@@ -29129,6 +30374,13 @@
       "usd",
       "$",
       "cashier",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "details",
       "small print",
       "terms",
@@ -29195,11 +30447,58 @@
   },
   {
     "name": "rectangle-horizontal",
-    "tags": ["rectangle", "aspect ratio", "16:9", "horizontal", "shape"]
+    "tags": [
+      "rectangle",
+      "aspect ratio",
+      "16:9",
+      "horizontal",
+      "shape",
+      "widget",
+      "card",
+      "panel",
+      "banner",
+      "block",
+      "frame",
+      "artboard",
+      "slide",
+      "landscape"
+    ]
   },
   {
-    "name": "rectangle-landscape-play",
+    "name": "rectangle-horizontal-play",
     "tags": ["music", "video", "start", "movie"]
+  },
+  {
+    "name": "rectangle-horizontal-plus",
+    "tags": [
+      "rectangle",
+      "aspect ratio",
+      "16:9",
+      "horizontal",
+      "shape",
+      "widget",
+      "card",
+      "panel",
+      "banner",
+      "block",
+      "frame",
+      "artboard",
+      "slide",
+      "landscape",
+      "plus",
+      "add",
+      "new",
+      "create",
+      "+",
+      "increase",
+      "increment",
+      "extra",
+      "insert",
+      "addition",
+      "added",
+      "positive",
+      "button"
+    ]
   },
   {
     "name": "rectangle-vertical",
@@ -29873,6 +31172,92 @@
     ]
   },
   {
+    "name": "rows-2-plus-bottom",
+    "tags": [
+      "lines",
+      "list",
+      "queue",
+      "preview",
+      "panel",
+      "paragraphs",
+      "parallel",
+      "series",
+      "split",
+      "vertical",
+      "horizontal",
+      "half",
+      "center",
+      "middle",
+      "even",
+      "drawer",
+      "plus",
+      "add",
+      "new",
+      "create",
+      "+",
+      "increase",
+      "increment",
+      "extra",
+      "insert",
+      "addition",
+      "added",
+      "position",
+      "placement",
+      "bottom",
+      "bottommost",
+      "bottom edge",
+      "lower edge",
+      "lower",
+      "below",
+      "block",
+      "y",
+      "y-axis"
+    ]
+  },
+  {
+    "name": "rows-2-plus-top",
+    "tags": [
+      "lines",
+      "list",
+      "queue",
+      "preview",
+      "panel",
+      "paragraphs",
+      "parallel",
+      "series",
+      "split",
+      "vertical",
+      "horizontal",
+      "half",
+      "center",
+      "middle",
+      "even",
+      "drawer",
+      "plus",
+      "add",
+      "new",
+      "create",
+      "+",
+      "increase",
+      "increment",
+      "extra",
+      "insert",
+      "addition",
+      "added",
+      "position",
+      "placement",
+      "top",
+      "topmost",
+      "top edge",
+      "upper edge",
+      "upper",
+      "above",
+      "block",
+      "y",
+      "y-axis"
+    ]
+  },
+  {
     "name": "rows-3",
     "tags": [
       "lines",
@@ -29941,7 +31326,24 @@
   },
   {
     "name": "rugby-ball",
-    "tags": ["rugby", "football", "ball", "goal", "sport"]
+    "tags": [
+      "rugby",
+      "american football",
+      "goal",
+      "sport",
+      "american",
+      "gridiron",
+      "pigskin",
+      "quarterback",
+      "touchdown",
+      "kick",
+      "team",
+      "score",
+      "super bowl",
+      "nfl",
+      "pitch",
+      "bounce"
+    ]
   },
   {
     "name": "ruler",
@@ -30578,11 +31980,17 @@
       "area",
       "square",
       "dashed",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "recognition",
       "read",
       "translate",
-      "copy",
-      "lines"
+      "copy"
     ]
   },
   {
@@ -30716,6 +32124,27 @@
     ]
   },
   {
+    "name": "screwdriver",
+    "tags": [
+      "tool",
+      "hardware",
+      "repair",
+      "screw",
+      "flathead",
+      "phillips",
+      "diy",
+      "fix",
+      "maintenance",
+      "construction",
+      "fastener",
+      "fastening",
+      "assembly",
+      "workshop",
+      "mechanic",
+      "furniture"
+    ]
+  },
+  {
     "name": "scroll",
     "tags": [
       "paper",
@@ -30747,6 +32176,13 @@
       "story",
       "code",
       "coding",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "changelog",
       "release notes"
     ]
@@ -32918,6 +34354,19 @@
   { "name": "shrub", "tags": ["forest", "undergrowth", "park", "nature"] },
   { "name": "shuffle", "tags": ["music", "random", "reorder"] },
   {
+    "name": "shuttlecock",
+    "tags": [
+      "badminton",
+      "birdie",
+      "feather",
+      "racket",
+      "racquet",
+      "net",
+      "sports",
+      "equipment"
+    ]
+  },
+  {
     "name": "sigma",
     "tags": [
       "alphabet",
@@ -34757,7 +36206,21 @@
   },
   {
     "name": "square-dashed-text",
-    "tags": ["dashed", "dotted", "broken line", "find", "search", "selection"]
+    "tags": [
+      "dashed",
+      "dotted",
+      "broken line",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "find",
+      "search",
+      "selection"
+    ]
   },
   {
     "name": "square-dashed-top-solid",
@@ -36032,6 +37495,35 @@
     ]
   },
   {
+    "name": "square-plus-corner",
+    "tags": [
+      "plus",
+      "add",
+      "new",
+      "create",
+      "+",
+      "increase",
+      "increment",
+      "extra",
+      "insert",
+      "addition",
+      "added",
+      "positive",
+      "calculate",
+      "calculator",
+      "button",
+      "keyboard",
+      "toolbar",
+      "maximum",
+      "upgrade",
+      "operator",
+      "join",
+      "concatenate",
+      "code",
+      "coding"
+    ]
+  },
+  {
     "name": "square-power",
     "tags": [
       "on",
@@ -36230,6 +37722,11 @@
     "name": "square-text",
     "tags": [
       "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
       "paragraph",
       "content",
       "note",
@@ -36250,6 +37747,280 @@
       "script",
       "code",
       "editor"
+    ]
+  },
+  {
+    "name": "square-text-align-bottom-center",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "position",
+      "placement",
+      "bottom",
+      "bottommost",
+      "bottom edge",
+      "lower edge",
+      "lower",
+      "below",
+      "vertical",
+      "block",
+      "y",
+      "y-axis",
+      "center",
+      "centre",
+      "middle",
+      "alignment",
+      "text box",
+      "table cell"
+    ]
+  },
+  {
+    "name": "square-text-align-bottom-left",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "position",
+      "placement",
+      "bottom",
+      "bottommost",
+      "bottom edge",
+      "lower edge",
+      "lower",
+      "below",
+      "vertical",
+      "block",
+      "y",
+      "y-axis",
+      "left",
+      "left edge",
+      "leftmost",
+      "left side",
+      "horizontal",
+      "inline",
+      "x",
+      "x-axis",
+      "alignment",
+      "text box",
+      "table cell"
+    ]
+  },
+  {
+    "name": "square-text-align-bottom-right",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "position",
+      "placement",
+      "bottom",
+      "bottommost",
+      "bottom edge",
+      "lower edge",
+      "lower",
+      "below",
+      "vertical",
+      "block",
+      "y",
+      "y-axis",
+      "right",
+      "right edge",
+      "rightmost",
+      "right side",
+      "horizontal",
+      "inline",
+      "x",
+      "x-axis",
+      "alignment",
+      "text box",
+      "table cell"
+    ]
+  },
+  {
+    "name": "square-text-align-middle-center",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "center",
+      "centre",
+      "middle",
+      "alignment",
+      "text box",
+      "table cell"
+    ]
+  },
+  {
+    "name": "square-text-align-middle-left",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "center",
+      "centre",
+      "middle",
+      "position",
+      "placement",
+      "left",
+      "left edge",
+      "leftmost",
+      "left side",
+      "horizontal",
+      "inline",
+      "x",
+      "x-axis",
+      "alignment",
+      "text box",
+      "table cell"
+    ]
+  },
+  {
+    "name": "square-text-align-middle-right",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "center",
+      "centre",
+      "middle",
+      "position",
+      "placement",
+      "right",
+      "right edge",
+      "rightmost",
+      "right side",
+      "horizontal",
+      "inline",
+      "x",
+      "x-axis",
+      "alignment",
+      "text box",
+      "table cell"
+    ]
+  },
+  {
+    "name": "square-text-align-top-center",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "position",
+      "placement",
+      "top",
+      "topmost",
+      "top edge",
+      "upper edge",
+      "upper",
+      "above",
+      "vertical",
+      "block",
+      "y",
+      "y-axis",
+      "center",
+      "centre",
+      "middle",
+      "alignment",
+      "text box",
+      "table cell"
+    ]
+  },
+  {
+    "name": "square-text-align-top-left",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "position",
+      "placement",
+      "top",
+      "topmost",
+      "top edge",
+      "upper edge",
+      "upper",
+      "above",
+      "vertical",
+      "block",
+      "y",
+      "y-axis",
+      "left",
+      "left edge",
+      "leftmost",
+      "left side",
+      "horizontal",
+      "inline",
+      "x",
+      "x-axis",
+      "alignment",
+      "text box",
+      "table cell"
+    ]
+  },
+  {
+    "name": "square-text-align-top-right",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "position",
+      "placement",
+      "top",
+      "topmost",
+      "top edge",
+      "upper edge",
+      "upper",
+      "above",
+      "vertical",
+      "block",
+      "y",
+      "y-axis",
+      "right",
+      "right edge",
+      "rightmost",
+      "right side",
+      "horizontal",
+      "inline",
+      "x",
+      "x-axis",
+      "alignment",
+      "text box",
+      "table cell"
     ]
   },
   {
@@ -36406,6 +38177,46 @@
       "updates",
       "storage",
       "stash"
+    ]
+  },
+  {
+    "name": "stairs-arrow-down-left",
+    "tags": [
+      "steps",
+      "stairwell",
+      "staircase",
+      "descending",
+      "downstairs",
+      "floor",
+      "level",
+      "wayfinding",
+      "signage",
+      "direction",
+      "diagonal",
+      "descent",
+      "egress",
+      "emergency exit",
+      "route"
+    ]
+  },
+  {
+    "name": "stairs-arrow-up-right",
+    "tags": [
+      "steps",
+      "stairwell",
+      "staircase",
+      "ascending",
+      "upstairs",
+      "floor",
+      "level",
+      "wayfinding",
+      "signage",
+      "direction",
+      "diagonal",
+      "access",
+      "transition",
+      "route",
+      "vertical"
     ]
   },
   { "name": "stamp", "tags": ["mark", "print", "clone", "loyalty", "library"] },
@@ -36669,6 +38480,27 @@
       "vector",
       "design",
       "graphic"
+    ]
+  },
+  {
+    "name": "steering-wheel",
+    "tags": [
+      "driving",
+      "driver",
+      "steering",
+      "wheel",
+      "helm",
+      "racing",
+      "racer",
+      "motor sport",
+      "formula one",
+      "formula 1",
+      "f1",
+      "car",
+      "vehicle",
+      "direction",
+      "cockpit",
+      "automotive"
     ]
   },
   {
@@ -37141,6 +38973,12 @@
       "summary",
       "ai",
       "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "overview"
     ]
   },
@@ -37335,6 +39173,13 @@
   {
     "name": "table-of-contents",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "toc",
       "outline",
       "navigation",
@@ -37380,6 +39225,19 @@
       "divide",
       "separate",
       "segment"
+    ]
+  },
+  {
+    "name": "table-tennis",
+    "tags": [
+      "ping-pong",
+      "bat",
+      "paddle",
+      "racquet",
+      "racket",
+      "net",
+      "bounce",
+      "score"
     ]
   },
   {
@@ -37629,6 +39487,10 @@
     ]
   },
   {
+    "name": "tennis-ball",
+    "tags": ["court", "racquet", "racket", "net", "deuce", "love", "bounce"]
+  },
+  {
     "name": "tent",
     "tags": [
       "tipi",
@@ -37725,7 +39587,19 @@
   },
   {
     "name": "text-align-center",
-    "tags": ["text", "alignment", "center", "centre", "middle"]
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "alignment",
+      "center",
+      "centre",
+      "middle"
+    ]
   },
   {
     "name": "text-align-end",
@@ -37741,23 +39615,46 @@
       "x",
       "x-axis",
       "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "alignment"
     ]
   },
   {
     "name": "text-align-justify",
-    "tags": ["text", "alignment", "justified", "menu", "list"]
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "alignment",
+      "justified",
+      "menu",
+      "list"
+    ]
   },
   {
     "name": "text-align-justify-center",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
       "paragraph",
       "alignment",
       "justified",
       "center",
       "centre",
       "middle",
-      "typography",
       "editor",
       "document"
     ]
@@ -37765,6 +39662,13 @@
   {
     "name": "text-align-justify-end",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "position",
       "placement",
       "right",
@@ -37775,11 +39679,9 @@
       "inline",
       "x",
       "x-axis",
-      "paragraph",
       "alignment",
       "justified",
       "end",
-      "typography",
       "editor",
       "document"
     ]
@@ -37787,6 +39689,13 @@
   {
     "name": "text-align-justify-start",
     "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "position",
       "placement",
       "left",
@@ -37797,11 +39706,9 @@
       "inline",
       "x",
       "x-axis",
-      "paragraph",
       "alignment",
       "justified",
       "start",
-      "typography",
       "editor",
       "document"
     ]
@@ -37820,6 +39727,12 @@
       "x",
       "x-axis",
       "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "alignment",
       "list"
     ]
@@ -37848,6 +39761,11 @@
       "text",
       "font",
       "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
       "drop cap",
       "format",
       "letter",
@@ -37879,6 +39797,12 @@
       "doodle",
       "rename",
       "customize",
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "lines",
+      "paragraph",
       "quick",
       "autosave",
       "prompt",
@@ -37888,7 +39812,20 @@
   },
   {
     "name": "text-quote",
-    "tags": ["blockquote", "quotation", "indent", "reply", "response"]
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "blockquote",
+      "quotation",
+      "indent",
+      "reply",
+      "response"
+    ]
   },
   {
     "name": "text-search",
@@ -37922,7 +39859,20 @@
       "document"
     ]
   },
-  { "name": "text-wrap", "tags": ["words", "lines", "break", "paragraph"] },
+  {
+    "name": "text-wrap",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "words",
+      "break"
+    ]
+  },
   {
     "name": "theater",
     "tags": [
@@ -38622,7 +40572,15 @@
       "bullet",
       "fast",
       "track",
-      "line"
+      "line",
+      "station",
+      "transportation",
+      "vehicle",
+      "commute",
+      "travel",
+      "rail",
+      "liner",
+      "passenger"
     ]
   },
   {
@@ -38637,7 +40595,37 @@
       "fast",
       "track",
       "line",
+      "station",
+      "transportation",
+      "vehicle",
+      "commute",
+      "travel",
+      "rail",
+      "liner",
+      "passenger",
       "speed"
+    ]
+  },
+  {
+    "name": "train-high-speed",
+    "tags": [
+      "railway",
+      "metro",
+      "subway",
+      "underground",
+      "high-speed",
+      "bullet",
+      "fast",
+      "track",
+      "line",
+      "station",
+      "transportation",
+      "vehicle",
+      "commute",
+      "travel",
+      "rail",
+      "liner",
+      "passenger"
     ]
   },
   { "name": "train-track", "tags": ["railway", "line"] },
@@ -38677,6 +40665,42 @@
       "recycle",
       "discard",
       "rubbish"
+    ]
+  },
+  {
+    "name": "trash-leaf",
+    "tags": [
+      "minus",
+      "remove",
+      "delete",
+      "cancel",
+      "erase",
+      "subtract",
+      "reduce",
+      "clear",
+      "exclude",
+      "-",
+      "empty",
+      "deletion",
+      "cleanup",
+      "junk",
+      "garbage",
+      "bin",
+      "waste",
+      "recycle",
+      "discard",
+      "rubbish",
+      "compost",
+      "organic",
+      "biodegradable",
+      "eco",
+      "green",
+      "environment",
+      "sustainability",
+      "composting",
+      "food waste",
+      "garden waste",
+      "yard waste"
     ]
   },
   {
