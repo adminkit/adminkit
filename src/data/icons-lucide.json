@@ -58,10 +58,6 @@
     ]
   },
   {
-    "name": "accessibility",
-    "tags": ["disability", "disabled", "dda", "wheelchair"]
-  },
-  {
     "name": "activity",
     "tags": [
       "pulse",
@@ -909,6 +905,62 @@
     ]
   },
   {
+    "name": "app-window-mac-x",
+    "tags": [
+      "application",
+      "app",
+      "window",
+      "gui",
+      "interface",
+      "modal",
+      "popup",
+      "menu bar",
+      "pane",
+      "executable",
+      "instance",
+      "integration",
+      "software",
+      "preferences",
+      "macos",
+      "osx",
+      "desktop",
+      "title bar",
+      "traffic lights",
+      "close button",
+      "minimize",
+      "maximize",
+      "native app",
+      "x",
+      "remove",
+      "delete",
+      "cancel",
+      "clear",
+      "close",
+      "discard",
+      "dismiss",
+      "erase",
+      "abort",
+      "reject",
+      "canceled",
+      "cancelled",
+      "cancellation",
+      "cross",
+      "times",
+      "ex",
+      "×",
+      "deny",
+      "decline",
+      "refuse",
+      "disabled",
+      "failed",
+      "unavailable",
+      "error",
+      "uninstall",
+      "crash",
+      "quit"
+    ]
+  },
+  {
     "name": "app-window-minus",
     "tags": [
       "application",
@@ -970,6 +1022,52 @@
       "install",
       "tab",
       "expand"
+    ]
+  },
+  {
+    "name": "app-window-x",
+    "tags": [
+      "application",
+      "app",
+      "window",
+      "gui",
+      "interface",
+      "modal",
+      "popup",
+      "menu bar",
+      "pane",
+      "executable",
+      "instance",
+      "integration",
+      "software",
+      "x",
+      "remove",
+      "delete",
+      "cancel",
+      "clear",
+      "close",
+      "discard",
+      "dismiss",
+      "erase",
+      "abort",
+      "reject",
+      "canceled",
+      "cancelled",
+      "cancellation",
+      "cross",
+      "times",
+      "ex",
+      "×",
+      "deny",
+      "decline",
+      "refuse",
+      "disabled",
+      "failed",
+      "unavailable",
+      "error",
+      "uninstall",
+      "crash",
+      "terminate"
     ]
   },
   {
@@ -4117,7 +4215,6 @@
       "curled"
     ]
   },
-  { "name": "bike", "tags": ["bicycle", "transport", "trip"] },
   {
     "name": "binary",
     "tags": [
@@ -7023,6 +7120,74 @@
       "trigger",
       "initiate",
       "reproduce"
+    ]
+  },
+  {
+    "name": "bug-stop",
+    "tags": [
+      "issue",
+      "error",
+      "defect",
+      "testing",
+      "troubleshoot",
+      "problem",
+      "report",
+      "debug",
+      "code",
+      "insect",
+      "beetle",
+      "halt",
+      "end",
+      "terminate",
+      "finish",
+      "cancel",
+      "abort",
+      "discontinue",
+      "interrupt",
+      "break",
+      "cease"
+    ]
+  },
+  {
+    "name": "bug-x",
+    "tags": [
+      "issue",
+      "error",
+      "defect",
+      "testing",
+      "troubleshoot",
+      "problem",
+      "report",
+      "debug",
+      "code",
+      "insect",
+      "beetle",
+      "x",
+      "remove",
+      "delete",
+      "cancel",
+      "clear",
+      "close",
+      "discard",
+      "dismiss",
+      "erase",
+      "abort",
+      "reject",
+      "canceled",
+      "cancelled",
+      "cancellation",
+      "cross",
+      "times",
+      "ex",
+      "×",
+      "deny",
+      "decline",
+      "refuse",
+      "disabled",
+      "failed",
+      "unavailable",
+      "invalid",
+      "unresolved"
     ]
   },
   { "name": "building", "tags": ["organisation", "organization"] },
@@ -11178,6 +11343,26 @@
     ]
   },
   {
+    "name": "circle-list",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "options",
+      "bullets",
+      "unordered",
+      "items",
+      "menu",
+      "navigation",
+      "view",
+      "button"
+    ]
+  },
+  {
     "name": "circle-minus",
     "tags": [
       "minus",
@@ -14848,6 +15033,35 @@
       "rotate",
       "rpm",
       "dj"
+    ]
+  },
+  {
+    "name": "display-port",
+    "tags": [
+      "socket",
+      "plug",
+      "slot",
+      "controller",
+      "connector",
+      "interface",
+      "console",
+      "signal",
+      "audio",
+      "video",
+      "visual",
+      "av",
+      "data",
+      "input",
+      "output",
+      "cable",
+      "monitor",
+      "screen",
+      "digital display",
+      "video interface",
+      "display interface",
+      "computer display",
+      "graphics",
+      "high resolution"
     ]
   },
   {
@@ -19528,6 +19742,88 @@
       "overlay"
     ]
   },
+  {
+    "name": "grid-lines",
+    "tags": [
+      "table",
+      "rows",
+      "columns",
+      "cells",
+      "borders",
+      "dividers",
+      "separators",
+      "spreadsheet",
+      "borderless",
+      "frameless",
+      "guides",
+      "number",
+      "pound",
+      "tic-tac-toe",
+      "noughts and crosses"
+    ]
+  },
+  {
+    "name": "grid-lines-horizontal",
+    "tags": [
+      "lines",
+      "list",
+      "queue",
+      "preview",
+      "paragraphs",
+      "parallel",
+      "series",
+      "split",
+      "vertical",
+      "horizontal",
+      "half",
+      "center",
+      "middle",
+      "even",
+      "drawers",
+      "table",
+      "rows",
+      "borders",
+      "dividers",
+      "separators",
+      "spreadsheet",
+      "stripes",
+      "ruled"
+    ]
+  },
+  {
+    "name": "grid-lines-vertical",
+    "tags": [
+      "lines",
+      "list",
+      "queue",
+      "preview",
+      "parallel",
+      "series",
+      "split",
+      "vertical",
+      "horizontal",
+      "thirds",
+      "triple",
+      "center",
+      "middle",
+      "alignment",
+      "even",
+      "sidebars",
+      "drawers",
+      "gutters",
+      "fold",
+      "reflow",
+      "typography",
+      "pagination",
+      "pages",
+      "table",
+      "columns",
+      "borders",
+      "dividers",
+      "separators",
+      "spreadsheet"
+    ]
+  },
   { "name": "grip", "tags": ["grab", "dots", "handle", "move", "drag"] },
   {
     "name": "grip-horizontal",
@@ -19842,6 +20138,28 @@
       "drag",
       "resize",
       "corner"
+    ]
+  },
+  {
+    "name": "hands-folded",
+    "tags": [
+      "prayer",
+      "namaste",
+      "anjali mudra",
+      "blessing",
+      "worship",
+      "spiritual",
+      "religious",
+      "please",
+      "thanks",
+      "thank you",
+      "gratitude",
+      "greeting",
+      "respect",
+      "begging",
+      "faith",
+      "meditation",
+      "mindfulness"
     ]
   },
   {
@@ -20737,6 +21055,43 @@
       "addition",
       "added",
       "medical"
+    ]
+  },
+  {
+    "name": "house-plus-center",
+    "tags": [
+      "home",
+      "living",
+      "building",
+      "residence",
+      "architecture",
+      "homepage",
+      "plus",
+      "add",
+      "new",
+      "create",
+      "+",
+      "increase",
+      "increment",
+      "extra",
+      "insert",
+      "addition",
+      "added",
+      "center",
+      "centre",
+      "middle",
+      "house",
+      "medical",
+      "health",
+      "clinic",
+      "healthcare",
+      "cross",
+      "first aid",
+      "doctor",
+      "home care",
+      "home visit",
+      "telemedicine",
+      "remote care"
     ]
   },
   {
@@ -22849,14 +23204,6 @@
   },
   {
     "name": "link",
-    "tags": ["chain", "url", "www", "http", "https", "website"]
-  },
-  {
-    "name": "link-2",
-    "tags": ["chain", "url", "www", "http", "https", "website"]
-  },
-  {
-    "name": "link-2-off",
     "tags": [
       "chain",
       "url",
@@ -22864,6 +23211,64 @@
       "http",
       "https",
       "website",
+      "hyperlink",
+      "web address"
+    ]
+  },
+  {
+    "name": "link-broken",
+    "tags": [
+      "chain",
+      "url",
+      "www",
+      "http",
+      "https",
+      "website",
+      "hyperlink",
+      "web address",
+      "unlink",
+      "unchain"
+    ]
+  },
+  {
+    "name": "link-horizontal",
+    "tags": [
+      "chain",
+      "url",
+      "www",
+      "http",
+      "https",
+      "website",
+      "hyperlink",
+      "web address"
+    ]
+  },
+  {
+    "name": "link-horizontal-broken",
+    "tags": [
+      "chain",
+      "url",
+      "www",
+      "http",
+      "https",
+      "website",
+      "hyperlink",
+      "web address",
+      "unlink",
+      "unchain"
+    ]
+  },
+  {
+    "name": "link-horizontal-off",
+    "tags": [
+      "chain",
+      "url",
+      "www",
+      "http",
+      "https",
+      "website",
+      "hyperlink",
+      "web address",
       "off",
       "disable",
       "hide",
@@ -22888,6 +23293,59 @@
       "strikethrough",
       "crossed out",
       "diagonal line",
+      "unlink",
+      "unchain"
+    ]
+  },
+  {
+    "name": "link-interlocked",
+    "tags": [
+      "chain",
+      "url",
+      "www",
+      "http",
+      "https",
+      "website",
+      "hyperlink",
+      "web address"
+    ]
+  },
+  {
+    "name": "link-off",
+    "tags": [
+      "chain",
+      "url",
+      "www",
+      "http",
+      "https",
+      "website",
+      "hyperlink",
+      "web address",
+      "off",
+      "disable",
+      "hide",
+      "restricted",
+      "turn off",
+      "block",
+      "/",
+      "cancel",
+      "cancelled",
+      "disabled",
+      "inactive",
+      "unavailable",
+      "deactivated",
+      "slash",
+      "blocked",
+      "ban",
+      "prohibited",
+      "forbidden",
+      "disallowed",
+      "hidden",
+      "invisible",
+      "strikethrough",
+      "crossed out",
+      "diagonal line",
+      "unlink",
       "unchain"
     ]
   },
@@ -26834,9 +27292,8 @@
   },
   { "name": "move-vertical", "tags": ["double", "arrow"] },
   { "name": "navigation", "tags": ["location", "travel"] },
-  { "name": "navigation-2", "tags": ["location", "travel"] },
   {
-    "name": "navigation-2-off",
+    "name": "navigation-off",
     "tags": [
       "location",
       "travel",
@@ -26866,8 +27323,9 @@
       "diagonal line"
     ]
   },
+  { "name": "navigation-vertical", "tags": ["location", "travel"] },
   {
-    "name": "navigation-off",
+    "name": "navigation-vertical-off",
     "tags": [
       "location",
       "travel",
@@ -29101,8 +29559,324 @@
     ]
   },
   {
-    "name": "person-standing",
-    "tags": ["people", "human", "accessibility", "stick figure"]
+    "name": "person",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "upright",
+      "posture",
+      "stance",
+      "idle",
+      "activity",
+      "accessibility",
+      "passenger"
+    ]
+  },
+  {
+    "name": "person-arms-spread",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "accessibility",
+      "inclusion",
+      "universal",
+      "stretching",
+      "posture",
+      "balance",
+      "anatomy",
+      "measurements"
+    ]
+  },
+  {
+    "name": "person-cycling",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "bicycle",
+      "bike",
+      "cyclist",
+      "ride",
+      "pedal",
+      "race",
+      "road race",
+      "track",
+      "velodrome",
+      "bmx",
+      "mountain bike",
+      "time trial",
+      "triathlon",
+      "olympics",
+      "athlete",
+      "commute",
+      "transport",
+      "trip",
+      "exercise",
+      "fitness",
+      "bicycling",
+      "bicyclist",
+      "biking",
+      "rider"
+    ]
+  },
+  {
+    "name": "person-ellipse",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "street view",
+      "street",
+      "panorama",
+      "panoramic",
+      "360",
+      "maps",
+      "location",
+      "navigation",
+      "viewpoint",
+      "virtual tour",
+      "street-level",
+      "360-degree",
+      "immersive",
+      "exploration"
+    ]
+  },
+  {
+    "name": "person-height",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "measurement",
+      "stature",
+      "tall",
+      "short",
+      "growth",
+      "ruler",
+      "scale",
+      "sizing",
+      "centimeters",
+      "cm",
+      "feet",
+      "inches",
+      "bmi",
+      "anthropometry",
+      "body measurements",
+      "body mass index"
+    ]
+  },
+  {
+    "name": "person-running",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "run",
+      "jogging",
+      "jog",
+      "sprint",
+      "marathon",
+      "athletics",
+      "track",
+      "relay",
+      "triathlon",
+      "olympics",
+      "race",
+      "pace",
+      "exercise",
+      "fitness",
+      "cardio",
+      "athlete",
+      "runner",
+      "cross-country",
+      "endurance",
+      "road running",
+      "treadmill"
+    ]
+  },
+  {
+    "name": "person-sitting",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "seated",
+      "seat",
+      "chair",
+      "rest",
+      "sedentary",
+      "posture",
+      "ergonomics",
+      "passenger",
+      "waiting",
+      "sit",
+      "sitter",
+      "occupant"
+    ]
+  },
+  {
+    "name": "person-swimming",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "swim",
+      "swimmer",
+      "pool",
+      "water",
+      "aquatic",
+      "freestyle",
+      "backstroke",
+      "breaststroke",
+      "butterfly",
+      "medley",
+      "open water",
+      "triathlon",
+      "olympics",
+      "laps",
+      "exercise",
+      "fitness"
+    ]
+  },
+  {
+    "name": "person-walking",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "walk",
+      "pedestrian",
+      "steps",
+      "stroll",
+      "hike",
+      "hiking",
+      "footpath",
+      "fitness",
+      "exercise",
+      "ambulation",
+      "trekking",
+      "trail",
+      "outdoors"
+    ]
+  },
+  {
+    "name": "person-walking-cane",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "white cane",
+      "blind",
+      "blindness",
+      "low vision",
+      "visual impairment",
+      "accessibility",
+      "orientation",
+      "mobility",
+      "independence",
+      "pedestrian",
+      "tactile",
+      "guidance",
+      "mobility aid",
+      "wayfinding",
+      "vision loss",
+      "visually impaired"
+    ]
+  },
+  {
+    "name": "person-walking-stick",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "cane",
+      "support",
+      "balance",
+      "assistance",
+      "assisted",
+      "rehabilitation",
+      "physiotherapy",
+      "accessibility",
+      "disability",
+      "mobility",
+      "mobility aid",
+      "walking aid",
+      "limited mobility"
+    ]
+  },
+  {
+    "name": "person-wheelchair",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "accessibility",
+      "accessible",
+      "disability",
+      "disabled",
+      "seating",
+      "parking",
+      "ramp",
+      "assistance"
+    ]
+  },
+  {
+    "name": "person-wheelchair-mobility",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "accessibility",
+      "accessible",
+      "disability",
+      "disabled",
+      "dda",
+      "independence",
+      "active",
+      "adaptive",
+      "adaptive sports",
+      "propulsion"
+    ]
+  },
+  {
+    "name": "persons-holding-hands",
+    "tags": [
+      "people",
+      "human",
+      "body",
+      "stick figure",
+      "together",
+      "pair",
+      "couple",
+      "relationship",
+      "friendship",
+      "companionship",
+      "partnership",
+      "family",
+      "community",
+      "support",
+      "unity",
+      "connection",
+      "solidarity",
+      "togetherness",
+      "bond",
+      "cooperation"
+    ]
   },
   {
     "name": "phi",
@@ -30503,6 +31277,36 @@
   {
     "name": "rectangle-vertical",
     "tags": ["rectangle", "aspect ratio", "9:16", "vertical", "shape"]
+  },
+  {
+    "name": "rectangle-vertical-arrow-down",
+    "tags": [
+      "import",
+      "export",
+      "save",
+      "pull",
+      "install",
+      "installation",
+      "rectangle",
+      "aspect ratio",
+      "9:16",
+      "vertical",
+      "shape",
+      "direction",
+      "movement",
+      "downward",
+      "downwards",
+      "south",
+      "descend",
+      "page down",
+      "smartphone",
+      "cellphone",
+      "mobile",
+      "iphone",
+      "app",
+      "file",
+      "application"
+    ]
   },
   { "name": "recycle", "tags": ["sustainability", "salvage", "arrows"] },
   { "name": "redo", "tags": ["undo", "rerun", "history"] },
@@ -32377,6 +33181,53 @@
       "cancel",
       "abort",
       "/"
+    ]
+  },
+  {
+    "name": "search-sparkles",
+    "tags": [
+      "search",
+      "magnifier",
+      "scan",
+      "scanning",
+      "browsing",
+      "finding",
+      "find",
+      "lookup",
+      "query",
+      "locate",
+      "explore",
+      "discover",
+      "browse",
+      "inspect",
+      "examine",
+      "investigate",
+      "magnifying glass",
+      "lens",
+      "zoom",
+      "inspection",
+      "visual search",
+      "loupe",
+      "enlarge",
+      "sparkle",
+      "magic",
+      "ai",
+      "stars",
+      "glitter",
+      "shimmer",
+      "twinkle",
+      "shine",
+      "shiny",
+      "enchantment",
+      "polish",
+      "sanitize",
+      "artificial intelligence",
+      "smart",
+      "assistant",
+      "automation",
+      "generate",
+      "enhancement",
+      "semantic"
     ]
   },
   {
@@ -35668,11 +36519,27 @@
   },
   {
     "name": "square-axis-horizontal",
-    "tags": ["reflect", "flip", "mirror", "alignment", "centerline"]
+    "tags": [
+      "reflect",
+      "flip",
+      "mirror",
+      "alignment",
+      "centerline",
+      "split",
+      "divide"
+    ]
   },
   {
     "name": "square-axis-vertical",
-    "tags": ["reflect", "flip", "mirror", "alignment", "centerline"]
+    "tags": [
+      "reflect",
+      "flip",
+      "mirror",
+      "alignment",
+      "centerline",
+      "split",
+      "divide"
+    ]
   },
   { "name": "square-bookmark", "tags": ["photo", "book"] },
   {
@@ -37029,6 +37896,27 @@
     ]
   },
   {
+    "name": "square-list",
+    "tags": [
+      "text",
+      "typography",
+      "typesetting",
+      "formatting",
+      "writing",
+      "lines",
+      "paragraph",
+      "options",
+      "bullets",
+      "unordered",
+      "items",
+      "menu",
+      "navigation",
+      "view",
+      "toolbar",
+      "button"
+    ]
+  },
+  {
     "name": "square-menu",
     "tags": ["bars", "navigation", "hamburger", "options", "menu bar", "panel"]
   },
@@ -37631,8 +38519,6 @@
       "photo"
     ]
   },
-  { "name": "square-split-horizontal", "tags": ["split", "divide"] },
-  { "name": "square-split-vertical", "tags": ["split", "divide"] },
   {
     "name": "square-square",
     "tags": ["float", "center", "centre", "middle", "rectangle"]
@@ -41248,8 +42134,6 @@
       "institute"
     ]
   },
-  { "name": "unlink", "tags": ["url", "unchain"] },
-  { "name": "unlink-2", "tags": ["url", "unchain"] },
   {
     "name": "unplug",
     "tags": [
@@ -42164,6 +43048,42 @@
       "verified",
       "badge",
       "champion"
+    ]
+  },
+  {
+    "name": "user-round-stethoscope",
+    "tags": [
+      "user",
+      "people",
+      "identity",
+      "individual",
+      "personal",
+      "person",
+      "account",
+      "contact",
+      "profile",
+      "member",
+      "client",
+      "participant",
+      "guest",
+      "customer",
+      "username",
+      "doctor",
+      "physician",
+      "clinician",
+      "practitioner",
+      "healthcare",
+      "medical",
+      "medicine",
+      "hospital",
+      "clinic",
+      "stethoscope",
+      "health",
+      "consultation",
+      "examination",
+      "diagnosis",
+      "care provider",
+      "medical staff"
     ]
   },
   {

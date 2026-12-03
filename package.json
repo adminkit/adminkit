@@ -82,7 +82,7 @@
     "bootstrap": "5.3.9",
     "chart.js": "4.6.2",
     "jsvectormap": "1.7.0",
-    "lucide": "1.84.0",
+    "lucide": "1.87.0",
     "simplebar": "6.3.3",
     "vanilla-calendar-pro": "3.4.2"
   },
@@ -92,17 +92,17 @@
     "@eslint/js": "10.0.1",
     "autoprefixer": "10.7.1",
     "eslint": "10.16.0",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "gray-matter": "4.0.3",
     "handlebars": "4.7.10",
     "js-beautify": "2.0.3",
     "lefthook": "2.2.4",
-    "lucide-static": "1.84.0",
-    "playwright": "1.65.1",
+    "lucide-static": "1.87.0",
+    "playwright": "1.65.2",
     "prettier": "3.9.10",
     "sass": "1.108.2",
     "sharp": "0.35.6",
-    "vite": "8.4.0",
+    "vite": "8.4.1",
     "vite-plugin-handlebars": "2.0.3"
   },
   "allowScripts": {
@@ -112,7 +112,7 @@
     "edition": "free"
   },
   "overrides": {
-    "minimatch": "11.0.1",
-    "glob": "14.0.3"
+    "minimatch": "11.0.10",
+    "glob": "14.0.7"
   }
 }
