@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Agent skill `skills/adminkit/SKILL.md`, shipped in the npm package: tells Claude Code, Cursor and other agents how to set up AdminKit and which rules to follow
 - Social preview image: `public/og-image.png` (1200x630) with its `og:image` and `twitter:card` tags in `src/partials/site-meta.hbs`. Change the domain in the image URL to yours.
 
 ### Changed
