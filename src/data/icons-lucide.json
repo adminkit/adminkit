@@ -4216,6 +4216,22 @@
     ]
   },
   {
+    "name": "big-wave",
+    "tags": [
+      "tsunami",
+      "water",
+      "sea",
+      "ocean",
+      "surf",
+      "swell",
+      "tide",
+      "coast",
+      "flood",
+      "disaster",
+      "hazard"
+    ]
+  },
+  {
     "name": "binary",
     "tags": [
       "digit",
@@ -7905,6 +7921,39 @@
     ]
   },
   {
+    "name": "calendar-rss",
+    "tags": [
+      "day",
+      "date",
+      "month",
+      "year",
+      "timestamp",
+      "event",
+      "birthday",
+      "birthdate",
+      "feed",
+      "subscribe",
+      "subscription",
+      "publish",
+      "publishing",
+      "schedule",
+      "events",
+      "ics",
+      "broadcast",
+      "syndication",
+      "updates",
+      "notifications",
+      "upcoming",
+      "agenda",
+      "public",
+      "live",
+      "follow",
+      "following",
+      "digest",
+      "channels"
+    ]
+  },
+  {
     "name": "calendar-search",
     "tags": [
       "day",
@@ -8061,6 +8110,58 @@
       "months",
       "years",
       "events"
+    ]
+  },
+  {
+    "name": "camcorder",
+    "tags": [
+      "camera",
+      "video",
+      "recording",
+      "capture",
+      "footage",
+      "film",
+      "movie",
+      "lens",
+      "equipment"
+    ]
+  },
+  {
+    "name": "camcorder-off",
+    "tags": [
+      "camera",
+      "video",
+      "recording",
+      "capture",
+      "footage",
+      "film",
+      "movie",
+      "lens",
+      "equipment",
+      "off",
+      "disable",
+      "hide",
+      "restricted",
+      "turn off",
+      "block",
+      "/",
+      "cancel",
+      "cancelled",
+      "disabled",
+      "inactive",
+      "unavailable",
+      "deactivated",
+      "slash",
+      "blocked",
+      "ban",
+      "prohibited",
+      "forbidden",
+      "disallowed",
+      "hidden",
+      "invisible",
+      "strikethrough",
+      "crossed out",
+      "diagonal line"
     ]
   },
   {
@@ -20999,6 +21100,26 @@
     ]
   },
   {
+    "name": "house-crack-ground",
+    "tags": [
+      "home",
+      "living",
+      "building",
+      "residence",
+      "architecture",
+      "homepage",
+      "earthquake",
+      "quake",
+      "seismic",
+      "tremor",
+      "disaster",
+      "hazard",
+      "damage",
+      "fracture",
+      "insurance"
+    ]
+  },
+  {
     "name": "house-heart",
     "tags": [
       "home",
@@ -21195,6 +21316,35 @@
       "download",
       "save",
       "export"
+    ]
+  },
+  {
+    "name": "image-exclamation-point",
+    "tags": [
+      "picture",
+      "photo",
+      "alert",
+      "warning",
+      "danger",
+      "caution",
+      "notice",
+      "error",
+      "risk",
+      "concern",
+      "hazard",
+      "exclamation mark",
+      "exclamation point",
+      "!",
+      "critical",
+      "urgent",
+      "severity",
+      "punctuation",
+      "symbol",
+      "low resolution",
+      "corrupted",
+      "broken",
+      "invalid",
+      "sensitive"
     ]
   },
   {
@@ -26992,8 +27142,58 @@
       "beach"
     ]
   },
-  { "name": "mountain", "tags": ["climb", "hike", "rock"] },
-  { "name": "mountain-snow", "tags": ["alpine", "climb", "snow"] },
+  {
+    "name": "mountain",
+    "tags": [
+      "climb",
+      "hike",
+      "rock",
+      "peak",
+      "summit",
+      "terrain",
+      "elevation",
+      "altitude",
+      "landscape",
+      "outdoors",
+      "wilderness",
+      "hiking",
+      "trekking",
+      "mountaineering",
+      "alpine",
+      "ridge",
+      "cliff"
+    ]
+  },
+  {
+    "name": "mountain-snow",
+    "tags": [
+      "climb",
+      "hike",
+      "rock",
+      "peak",
+      "summit",
+      "terrain",
+      "elevation",
+      "altitude",
+      "landscape",
+      "outdoors",
+      "wilderness",
+      "hiking",
+      "trekking",
+      "mountaineering",
+      "alpine",
+      "ridge",
+      "cliff",
+      "winter",
+      "ice",
+      "glacier",
+      "ski",
+      "skiing",
+      "snowboarding",
+      "resort",
+      "cold"
+    ]
+  },
   { "name": "mouse", "tags": ["device", "scroll", "click"] },
   {
     "name": "mouse-left",
@@ -43761,6 +43961,21 @@
   {
     "name": "voicemail",
     "tags": ["phone", "cassette", "tape", "reel", "recording", "audio"]
+  },
+  {
+    "name": "volcano",
+    "tags": [
+      "eruption",
+      "lava",
+      "magma",
+      "ash",
+      "crater",
+      "mountain",
+      "geology",
+      "disaster",
+      "hazard",
+      "nature"
+    ]
   },
   {
     "name": "volleyball",
