@@ -77,32 +77,32 @@
     "iOS >= 16.4"
   ],
   "dependencies": {
-    "@fontsource/inter": "5.3.0",
+    "@fontsource/inter": "5.3.2",
     "@popperjs/core": "2.11.8",
     "bootstrap": "5.3.9",
-    "chart.js": "4.6.2",
-    "jsvectormap": "1.7.0",
-    "lucide": "1.87.0",
+    "chart.js": "4.6.3",
+    "jsvectormap": "1.7.1",
+    "lucide": "1.91.0",
     "simplebar": "6.3.3",
-    "vanilla-calendar-pro": "3.4.2"
+    "vanilla-calendar-pro": "3.4.3"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
     "autoprefixer": "10.7.1",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "globals": "17.15.0",
     "gray-matter": "4.0.3",
     "handlebars": "4.7.10",
     "js-beautify": "2.0.3",
-    "lefthook": "2.2.4",
-    "lucide-static": "1.87.0",
-    "playwright": "1.65.2",
+    "lefthook": "2.3.2",
+    "lucide-static": "1.91.0",
+    "playwright": "1.66.0",
     "prettier": "3.9.10",
-    "sass": "1.108.2",
+    "sass": "1.109.0",
     "sharp": "0.35.6",
-    "vite": "8.4.1",
+    "vite": "8.4.2",
     "vite-plugin-handlebars": "2.0.3"
   },
   "allowScripts": {
