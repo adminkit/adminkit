@@ -82,7 +82,7 @@
     "bootstrap": "5.3.9",
     "chart.js": "4.6.3",
     "jsvectormap": "1.7.1",
-    "lucide": "1.91.0",
+    "lucide": "1.94.0",
     "simplebar": "6.3.3",
     "vanilla-calendar-pro": "3.4.3"
   },
@@ -96,13 +96,13 @@
     "gray-matter": "4.0.3",
     "handlebars": "4.7.10",
     "js-beautify": "2.0.3",
-    "lefthook": "2.3.2",
-    "lucide-static": "1.91.0",
-    "playwright": "1.66.0",
+    "lefthook": "2.3.3",
+    "lucide-static": "1.94.0",
+    "playwright": "1.66.1",
     "prettier": "3.9.10",
     "sass": "1.109.0",
     "sharp": "0.35.6",
-    "vite": "8.4.2",
+    "vite": "8.4.4",
     "vite-plugin-handlebars": "2.0.3"
   },
   "allowScripts": {
