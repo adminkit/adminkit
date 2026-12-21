@@ -10665,6 +10665,76 @@
     ]
   },
   {
+    "name": "circle-dollar-sign-off",
+    "tags": [
+      "currency",
+      "money",
+      "cash",
+      "banknote",
+      "funds",
+      "finance",
+      "payment",
+      "balance",
+      "transaction",
+      "bill",
+      "invoice",
+      "receipt",
+      "fee",
+      "subscription",
+      "price",
+      "cost",
+      "amount",
+      "revenue",
+      "income",
+      "expense",
+      "banking",
+      "exchange",
+      "financial",
+      "economy",
+      "pricing",
+      "prices",
+      "monetization",
+      "marketing",
+      "off",
+      "disable",
+      "hide",
+      "restricted",
+      "turn off",
+      "block",
+      "/",
+      "cancel",
+      "cancelled",
+      "disabled",
+      "inactive",
+      "unavailable",
+      "deactivated",
+      "slash",
+      "blocked",
+      "ban",
+      "prohibited",
+      "forbidden",
+      "disallowed",
+      "hidden",
+      "invisible",
+      "strikethrough",
+      "crossed out",
+      "diagonal line",
+      "remove",
+      "exit",
+      "symbol",
+      "zero",
+      "record",
+      "shape",
+      "wallet",
+      "frozen",
+      "withdrawal",
+      "limit",
+      "premium",
+      "free",
+      "no cost"
+    ]
+  },
+  {
     "name": "circle-dot",
     "tags": [
       "pending",
@@ -11816,6 +11886,46 @@
     "tags": ["shape", "bullet", "gender", "genderless"]
   },
   {
+    "name": "circle-small-off",
+    "tags": [
+      "shape",
+      "bullet",
+      "gender",
+      "genderless",
+      "off",
+      "disable",
+      "hide",
+      "restricted",
+      "turn off",
+      "block",
+      "/",
+      "cancel",
+      "cancelled",
+      "disabled",
+      "inactive",
+      "unavailable",
+      "deactivated",
+      "slash",
+      "blocked",
+      "ban",
+      "prohibited",
+      "forbidden",
+      "disallowed",
+      "hidden",
+      "invisible",
+      "strikethrough",
+      "crossed out",
+      "diagonal line",
+      "dot",
+      "point",
+      "node",
+      "breakpoint",
+      "toggle",
+      "mute",
+      "diameter"
+    ]
+  },
+  {
     "name": "circle-speed-lines",
     "tags": [
       "fast",
@@ -11962,6 +12072,30 @@
       "linter",
       "multiply",
       "multiplication"
+    ]
+  },
+  {
+    "name": "circles-small",
+    "tags": [
+      "shape",
+      "coins",
+      "cash",
+      "money",
+      "bullet",
+      "dot",
+      "point",
+      "node",
+      "breakpoint",
+      "collection",
+      "composition",
+      "tokens",
+      "merge",
+      "group",
+      "overlap",
+      "intersection",
+      "venn",
+      "diagram",
+      "multiple"
     ]
   },
   {
@@ -12837,6 +12971,62 @@
       "insert",
       "addition",
       "added"
+    ]
+  },
+  {
+    "name": "clock-x",
+    "tags": [
+      "clock",
+      "time",
+      "hour",
+      "minute",
+      "second",
+      "timestamp",
+      "timer",
+      "duration",
+      "interval",
+      "frequency",
+      "schedule",
+      "deadline",
+      "pending",
+      "delayed",
+      "watch",
+      "history",
+      "alarm",
+      "x",
+      "remove",
+      "delete",
+      "cancel",
+      "clear",
+      "close",
+      "discard",
+      "dismiss",
+      "erase",
+      "abort",
+      "reject",
+      "canceled",
+      "cancelled",
+      "cancellation",
+      "cross",
+      "times",
+      "ex",
+      "×",
+      "deny",
+      "decline",
+      "refuse",
+      "disabled",
+      "failed",
+      "unavailable",
+      "error",
+      "expire",
+      "expired",
+      "expiry",
+      "expiration",
+      "timeout",
+      "timed out",
+      "invalid",
+      "session",
+      "reservation"
     ]
   },
   {
@@ -15596,6 +15786,25 @@
     ]
   },
   { "name": "drumstick", "tags": ["food", "chicken", "meat"] },
+  {
+    "name": "duck",
+    "tags": [
+      "waterfowl",
+      "quack",
+      "feather",
+      "swan",
+      "mallard",
+      "duvet",
+      "nature",
+      "ducky",
+      "rubber duck",
+      "wildlife",
+      "animal",
+      "bird",
+      "fowl",
+      "avian"
+    ]
+  },
   { "name": "dumbbell", "tags": ["barbell", "weight", "workout", "gym"] },
   { "name": "ear", "tags": ["hearing", "noise", "audio", "accessibility"] },
   {
@@ -15769,6 +15978,38 @@
       "brunch",
       "morning",
       "easter"
+    ]
+  },
+  {
+    "name": "egg-crack",
+    "tags": [
+      "bird",
+      "chicken",
+      "nest",
+      "hatch",
+      "shell",
+      "incubate",
+      "soft boiled",
+      "hard",
+      "breakfast",
+      "brunch",
+      "morning",
+      "easter",
+      "life",
+      "chick",
+      "poultry",
+      "oval",
+      "break",
+      "fragile",
+      "damaged",
+      "broken",
+      "cooking",
+      "recipe",
+      "baking",
+      "farm",
+      "surprise",
+      "reveal",
+      "reward"
     ]
   },
   { "name": "egg-fried", "tags": ["food", "breakfast"] },
@@ -17900,6 +18141,22 @@
       "favourite",
       "save",
       "read later"
+    ]
+  },
+  {
+    "name": "folder-box",
+    "tags": [
+      "directory",
+      "cube",
+      "3d",
+      "model",
+      "asset",
+      "object",
+      "package",
+      "archive",
+      "isometric",
+      "cad",
+      "blueprint"
     ]
   },
   {
@@ -20075,6 +20332,19 @@
   {
     "name": "hammer",
     "tags": ["mallet", "nails", "diy", "toolbox", "build", "construction"]
+  },
+  {
+    "name": "hammer-ball-peen",
+    "tags": [
+      "hammer",
+      "mallet",
+      "bumping",
+      "bodywork",
+      "auto",
+      "repair",
+      "machinist",
+      "metalwork"
+    ]
   },
   {
     "name": "hand",
@@ -22483,6 +22753,26 @@
   {
     "name": "leafy-green",
     "tags": ["salad", "lettuce", "vegetable", "chard", "cabbage", "bok choy"]
+  },
+  {
+    "name": "leather",
+    "tags": [
+      "animal hide",
+      "rawhide",
+      "suede",
+      "tanning",
+      "tannery",
+      "material",
+      "fabric",
+      "upholstery",
+      "crafting",
+      "offcut",
+      "repair",
+      "restoration",
+      "conditioning",
+      "armor",
+      "armour"
+    ]
   },
   { "name": "lectern", "tags": ["pulpit", "podium", "stand"] },
   {
@@ -33799,6 +34089,43 @@
     ]
   },
   {
+    "name": "shield-arrow-right-enter",
+    "tags": [
+      "shield",
+      "privacy",
+      "safeguard",
+      "security",
+      "cybersecurity",
+      "secure",
+      "safety",
+      "protection",
+      "protected",
+      "guard",
+      "guardian",
+      "defense",
+      "defence",
+      "defender",
+      "prevention",
+      "in",
+      "inside",
+      "inwards",
+      "input",
+      "incoming",
+      "import",
+      "insert",
+      "entry",
+      "entrance",
+      "ingress",
+      "private endpoint",
+      "private link",
+      "secure access",
+      "zero trust",
+      "inbound",
+      "firewall",
+      "sign in"
+    ]
+  },
+  {
     "name": "shield-ban",
     "tags": [
       "shield",
@@ -40257,6 +40584,24 @@
     ]
   },
   {
+    "name": "table-dictionary",
+    "tags": [
+      "spreadsheet",
+      "grid",
+      "csv",
+      "xls",
+      "xlsx",
+      "excel",
+      "lookup",
+      "key-value",
+      "vocabulary",
+      "taxonomy",
+      "glossary",
+      "lexicon",
+      "mapping"
+    ]
+  },
+  {
     "name": "table-of-contents",
     "tags": [
       "text",
@@ -42029,6 +42374,25 @@
     ]
   },
   {
+    "name": "trowel",
+    "tags": [
+      "masonry",
+      "mortar",
+      "bricklaying",
+      "builder",
+      "construction",
+      "tool",
+      "hand tool",
+      "bricklayer",
+      "brick",
+      "cement",
+      "plaster",
+      "plastering",
+      "pointing",
+      "concrete"
+    ]
+  },
+  {
     "name": "truck",
     "tags": ["delivery", "van", "shipping", "haulage", "lorry"]
   },
@@ -42739,6 +43103,57 @@
     ]
   },
   {
+    "name": "user-question-mark",
+    "tags": [
+      "user",
+      "people",
+      "identity",
+      "individual",
+      "personal",
+      "person",
+      "account",
+      "contact",
+      "profile",
+      "member",
+      "client",
+      "participant",
+      "guest",
+      "customer",
+      "username",
+      "help",
+      "assistance",
+      "support",
+      "guide",
+      "tutorial",
+      "manual",
+      "faq",
+      "hint",
+      "query",
+      "unknown",
+      "unidentified",
+      "unspecified",
+      "uncertain",
+      "unsure",
+      "doubt",
+      "undetermined",
+      "missing",
+      "to be determined",
+      "mystery",
+      "question",
+      "question mark",
+      "?",
+      "quiz",
+      "inquiry",
+      "enquiry",
+      "ask",
+      "punctuation",
+      "symbol",
+      "anonymous",
+      "unverified",
+      "verification"
+    ]
+  },
+  {
     "name": "user-round",
     "tags": [
       "user",
@@ -43146,6 +43561,57 @@
       "subscribe",
       "invite",
       "invitation"
+    ]
+  },
+  {
+    "name": "user-round-question-mark",
+    "tags": [
+      "user",
+      "people",
+      "identity",
+      "individual",
+      "personal",
+      "person",
+      "account",
+      "contact",
+      "profile",
+      "member",
+      "client",
+      "participant",
+      "guest",
+      "customer",
+      "username",
+      "help",
+      "assistance",
+      "support",
+      "guide",
+      "tutorial",
+      "manual",
+      "faq",
+      "hint",
+      "query",
+      "unknown",
+      "unidentified",
+      "unspecified",
+      "uncertain",
+      "unsure",
+      "doubt",
+      "undetermined",
+      "missing",
+      "to be determined",
+      "mystery",
+      "question",
+      "question mark",
+      "?",
+      "quiz",
+      "inquiry",
+      "enquiry",
+      "ask",
+      "punctuation",
+      "symbol",
+      "anonymous",
+      "unverified",
+      "verification"
     ]
   },
   {
@@ -44138,6 +44604,24 @@
       "wizard",
       "magician",
       "selection"
+    ]
+  },
+  {
+    "name": "wardrobe",
+    "tags": [
+      "armoire",
+      "bedroom",
+      "cabinet",
+      "closet",
+      "clothes",
+      "clothing",
+      "apparel",
+      "cupboard",
+      "dresser",
+      "drawer",
+      "shelves",
+      "furniture",
+      "storage"
     ]
   },
   {
